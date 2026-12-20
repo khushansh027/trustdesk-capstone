@@ -1,0 +1,41 @@
+@'
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local databases and runtime files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local deployment/build artifacts
+.vercel/
+node_modules/
+dist/
+build/
+
+# Local editor extension artifacts
+.github/modernize/
+'@ | Set-Content -Path .gitignore -Encoding utf8
